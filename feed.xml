@@ -13,10 +13,26 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Mon, 30 Nov 2026 15:11:53 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:28:04 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
+    <item>
+      <title>[4Linux] A inteligência das abelhas Mamangava e o tamanho das IAs</title>
+      <link>https://blog.4linux.com.br/ia-para-maiores-a-inteligencia-das-abelhas-mamangava-e-o-tamanho-das-ias/</link>
+      <description>Um estudo publicado esta semana (19/11/26) na revista Science mostra uma inteligência sofisticada das abelhas Mamangava. A matéria foi publicada também na folha de São Paulo pelo jornalista especializado em The post A inteligência das abelhas Mamangava e o tamanho das IAs appeared first on Blog...</description>
+      <pubDate>Wed, 25 Nov 2026 16:27:50 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13978</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] A Evolução para a Alta Disponibilidade (HA) na Observabilidade</title>
+      <link>https://blog.4linux.com.br/a-evolucao-para-a-alta-disponibilidade-ha-na-observabilidade/</link>
+      <description>Entenda as vantagens, benefícios a longo prazo e os desafios técnicos de escalar seu ambiente de monitoramento. The post A Evolução para a Alta Disponibilidade (HA) na Observabilidade appeared first on Blog 4Linux .</description>
+      <pubDate>Wed, 18 Nov 2026 18:02:47 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13434</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
     <item>
       <title>[FSFLA] IRPF-Livre 2023 released</title>
       <link>http://www.fsfla.org/ikiwiki/anuncio/2023-05-IRPF-Livre-2023.en.html</link>
@@ -40,6 +56,126 @@
       <pubDate>Wed, 17 May 2023 22:00:24 -0000</pubDate>
       <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/anuncio/2023-05-IRPF-Livre-2023.pt.html</guid>
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
+    </item>
+    <item>
+      <title>[LWN] switched to DNF5</title>
+      <link>https://lwn.net/Articles/969640/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/969640/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1108358/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1108358/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Early in the 7.4 merge window</title>
+      <link>https://lwn.net/Articles/1101211/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1101211/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1103714/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1103714/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] openSUSE Project</title>
+      <link>https://opensuse.org/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <guid isPermaLink="false">https://opensuse.org/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
+      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
+      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
+      <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] The AI Security Gap Hiding in Routine Maintenance</title>
+      <link>https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Apache NetBeans 32 chega com suporte ao GlassFish 8 e melhorias para Java, Git, Docker e Gradle</title>
+      <link>https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Casais dividem o controle e o tempo de jogo em GTA VI, sem abrir mão da rotina</title>
+      <link>https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Ferramenta de hacking com IA, TV 24/7 do Google e a polêmica dos data centers: os temas do novo podcast da 404 Media</title>
+      <link>https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Anthropic estreia na Nasdaq valendo US$ 1,5 trilhão e acende alerta sobre custo da IA</title>
+      <link>https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] k3d: clusters Kubernetes leves dentro do Docker</title>
+      <link>https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</link>
+      <description></description>
+      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[Linux Today] Pangolin Reverse Proxy Moves to Dual Licensing With New Enterprise Edition</title>
@@ -90,132 +226,36 @@
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
     <item>
-      <title>[LWN] Early in the 7.4 merge window</title>
-      <link>https://lwn.net/Articles/1101211/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:11:53 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1101211/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1103714/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:11:53 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1103714/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] openSUSE Project</title>
-      <link>https://opensuse.org/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:11:53 -0000</pubDate>
-      <guid isPermaLink="false">https://opensuse.org/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1107830/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:11:53 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1107830/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] a patch set</title>
-      <link>https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:11:53 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
-      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:51 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:51 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
-      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:51 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
-      <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:51 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] The AI Security Gap Hiding in Routine Maintenance</title>
-      <link>https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:51 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Apache NetBeans 32 chega com suporte ao GlassFish 8 e melhorias para Java, Git, Docker e Gradle</title>
-      <link>https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Casais dividem o controle e o tempo de jogo em GTA VI, sem abrir mão da rotina</title>
-      <link>https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Ferramenta de hacking com IA, TV 24/7 do Google e a polêmica dos data centers: os temas do novo podcast da 404 Media</title>
-      <link>https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Anthropic estreia na Nasdaq valendo US$ 1,5 trilhão e acende alerta sobre custo da IA</title>
-      <link>https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] k3d: clusters Kubernetes leves dentro do Docker</title>
-      <link>https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</link>
-      <description></description>
-      <pubDate>Mon, 30 Nov 2026 15:06:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
       <title>[FSFLA] 6point4.en</title>
       <link>http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</link>
       <description>When I&apos;m Six Point Four Jason Self with a little help from my friend Alex Oliva When I get older, losing more bugs , In today&apos;s release, Will you still be sending me your problem reports, kernel patches, boot me with grub? Will you rejoice, and cheer for my might, Weeding out the blobs? Will you...</description>
       <pubDate>Mon, 26 Jun 2023 01:43:38 -0000</pubDate>
       <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</guid>
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
+    </item>
+    <item>
+      <title>[4Linux] Curso de Segurança em Cluster Kubernetes CKS da 4Linux está de cara nova: conheça todas as novidades</title>
+      <link>https://blog.4linux.com.br/curso-de-seguranca-em-cluster-kubernetes-cks-da-4linux-esta-de-cara-nova-conheca-todas-as-novidades/</link>
+      <description>A segurança em ambientes Kubernetes se tornou uma das principais preocupações das empresas que utilizam Containers e arquiteturas de microsserviços. Com aplicações cada vez mais distribuídas, proteger apenas a infraestrutura The post Curso de Segurança em Cluster Kubernetes CKS da 4Linux está de...</description>
+      <pubDate>Fri, 13 Nov 2026 17:48:18 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13913</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] A conta da inteligência artificial é maior do que aparece</title>
+      <link>https://blog.4linux.com.br/ia-para-maiores-a-conta-da-inteligencia-artificial-e-maior-do-que-aparece/</link>
+      <description>Dois textos recentes ajudam a enxergar isso. Um é do Wall Street Journal, sobre gastosque não aparecem no balanço das empresas. O outro é do Financial Times, sobre a receitada The post A conta da inteligência artificial é maior do que aparece appeared first on Blog 4Linux .</description>
+      <pubDate>Fri, 13 Nov 2026 03:40:17 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13931</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] Zabbix 8.0 LTS: o que muda na versão open source</title>
+      <link>https://blog.4linux.com.br/compartilhando-conhecimento-de-ia-zabbix-8-0-lts-o-que-muda-na-versao-open-source/</link>
+      <description>O Zabbix 8.0 LTS chegou com uma lista enorme de evoluções. Mapeamos os 11 principais motivos para você ficar por dentro e entender por que o 8.0 faz tanta diferença The post Zabbix 8.0 LTS: o que muda na versão open source appeared first on Blog 4Linux .</description>
+      <pubDate>Fri, 13 Nov 2026 03:11:15 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13938</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
   </channel>
 </rss>
