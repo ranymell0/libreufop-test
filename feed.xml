@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Tue, 01 Dec 2026 06:28:04 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:00:43 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -58,10 +58,26 @@
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
     <item>
+      <title>[LWN] RSA</title>
+      <link>https://en.wikipedia.org/wiki/RSA_cryptosystem</link>
+      <description></description>
+      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
+      <guid isPermaLink="false">https://en.wikipedia.org/wiki/RSA_cryptosystem</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1110270/</link>
+      <description></description>
+      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1110270/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
       <title>[LWN] switched to DNF5</title>
       <link>https://lwn.net/Articles/969640/</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/969640/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -69,7 +85,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1108358/</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1108358/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -77,31 +93,15 @@
       <title>[LWN] Early in the 7.4 merge window</title>
       <link>https://lwn.net/Articles/1101211/</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1101211/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1103714/</link>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1103714/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] openSUSE Project</title>
-      <link>https://opensuse.org/</link>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:04 -0000</pubDate>
-      <guid isPermaLink="false">https://opensuse.org/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
     <item>
       <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
       <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -109,7 +109,7 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -117,7 +117,7 @@
       <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
       <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -125,7 +125,7 @@
       <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
       <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -133,15 +133,39 @@
       <title>[Linux Foundation] The AI Security Gap Hiding in Routine Maintenance</title>
       <link>https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:28:00 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Por dentro do Linux: arquitetura, kernel e os mecanismos que sustentam a computação moderna.</title>
+      <link>https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</link>
+      <description></description>
+      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Driver aberto para GPUs Nvidia no Linux promete desempenho maior e menos bloqueios de software</title>
+      <link>https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</link>
+      <description></description>
+      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Colunas: um gerenciador de arquivos para Linux</title>
+      <link>https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</link>
+      <description></description>
+      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[Viva o Linux] Apache NetBeans 32 chega com suporte ao GlassFish 8 e melhorias para Java, Git, Docker e Gradle</title>
       <link>https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -149,32 +173,8 @@
       <title>[Viva o Linux] Casais dividem o controle e o tempo de jogo em GTA VI, sem abrir mão da rotina</title>
       <link>https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Ferramenta de hacking com IA, TV 24/7 do Google e a polêmica dos data centers: os temas do novo podcast da 404 Media</title>
-      <link>https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</link>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ferramenta-de-hacking-com-ia-tv-24-7-do-google-e-a-polemica-dos-data-centers-os-temas-do-novo-podcast-da-404-media/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Anthropic estreia na Nasdaq valendo US$ 1,5 trilhão e acende alerta sobre custo da IA</title>
-      <link>https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</link>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/anthropic-estreia-na-nasdaq-valendo-us-1-5-trilhao-e-acende-alerta-sobre-custo-da-ia/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] k3d: clusters Kubernetes leves dentro do Docker</title>
-      <link>https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</link>
-      <description></description>
-      <pubDate>Tue, 01 Dec 2026 06:27:59 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/k3d-clusters-Kubernetes-leves-dentro-do-Docker/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
