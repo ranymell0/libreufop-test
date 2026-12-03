@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Wed, 02 Dec 2026 04:00:43 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:37:19 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -58,124 +58,12 @@
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
     <item>
-      <title>[LWN] RSA</title>
-      <link>https://en.wikipedia.org/wiki/RSA_cryptosystem</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
-      <guid isPermaLink="false">https://en.wikipedia.org/wiki/RSA_cryptosystem</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1110270/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1110270/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] switched to DNF5</title>
-      <link>https://lwn.net/Articles/969640/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/969640/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1108358/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1108358/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Early in the 7.4 merge window</title>
-      <link>https://lwn.net/Articles/1101211/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:43 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1101211/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
-      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
-      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
-      <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] The AI Security Gap Hiding in Routine Maintenance</title>
-      <link>https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:38 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-ai-security-gap-hiding-in-routine-maintenance</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Por dentro do Linux: arquitetura, kernel e os mecanismos que sustentam a computação moderna.</title>
-      <link>https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Driver aberto para GPUs Nvidia no Linux promete desempenho maior e menos bloqueios de software</title>
-      <link>https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Colunas: um gerenciador de arquivos para Linux</title>
-      <link>https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Apache NetBeans 32 chega com suporte ao GlassFish 8 e melhorias para Java, Git, Docker e Gradle</title>
-      <link>https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apache-netbeans-32-chega-com-suporte-ao-glassfish-8-e-melhorias-para-java-git-docker-e-gradle/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Casais dividem o controle e o tempo de jogo em GTA VI, sem abrir mão da rotina</title>
-      <link>https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 04:00:37 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/casais-dividem-o-controle-e-o-tempo-de-jogo-em-gta-vi-sem-abrir-mao-da-rotina/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+      <title>[4Linux] Fundamentos de Containers: Do zero ao seu primeiro deploy — conheça o novo curso da 4Linux</title>
+      <link>https://blog.4linux.com.br/fundamentos-de-containers-do-zero-ao-seu-primeiro-deploy-conheca-o-novo-curso-da-4linux/</link>
+      <description>Poucas tecnologias mudaram tanto a forma de construir e entregar software quanto os containers. Eles estão no pipeline de integração contínua, nos clusters Kubernetes que sustentam aplicações em produção, no The post Fundamentos de Containers: Do zero ao seu primeiro deploy — conheça o novo curso...</description>
+      <pubDate>Wed, 02 Dec 2026 14:45:17 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13995</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
     <item>
       <title>[Linux Today] Pangolin Reverse Proxy Moves to Dual Licensing With New Enterprise Edition</title>
@@ -218,6 +106,126 @@
       <source url="https://feeds.feedburner.com/linuxtoday/linux">Linux Today</source>
     </item>
     <item>
+      <title>[LWN] this early-November patch series</title>
+      <link>https://lwn.net/ml/all/20261102112549.714541309@infradead.org</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/ml/all/20261102112549.714541309@infradead.org</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1110591/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1110591/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] RSA</title>
+      <link>https://en.wikipedia.org/wiki/RSA_cryptosystem</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
+      <guid isPermaLink="false">https://en.wikipedia.org/wiki/RSA_cryptosystem</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1110270/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1110270/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] switched to DNF5</title>
+      <link>https://lwn.net/Articles/969640/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/969640/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
+      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
+      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
+      <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Site mostra quais satélites passaram sobre sua região nos últimos dias</title>
+      <link>https://www.vivaolinux.com.br/noticia/site-mostra-quais-satelites-passaram-sobre-sua-regiao-nos-ultimos-dias/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/site-mostra-quais-satelites-passaram-sobre-sua-regiao-nos-ultimos-dias/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Falha no kernel Linux pode dar root via USB sem login ou clique</title>
+      <link>https://www.vivaolinux.com.br/noticia/falha-no-kernel-linux-pode-dar-root-via-usb-sem-login-ou-clique/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/falha-no-kernel-linux-pode-dar-root-via-usb-sem-login-ou-clique/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Por dentro do Linux: arquitetura, kernel e os mecanismos que sustentam a computação moderna.</title>
+      <link>https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Driver aberto para GPUs Nvidia no Linux promete desempenho maior e menos bloqueios de software</title>
+      <link>https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Colunas: um gerenciador de arquivos para Linux</title>
+      <link>https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</link>
+      <description></description>
+      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
       <title>[FSFLA] Suitable Online Bank(rupt)ing</title>
       <link>http://www.fsfla.org/ikiwiki/texto/bancarrota.en.html</link>
       <description>Suitable Online Bank(rupt)ing Alexandre Oliva For the past couple of decades, I&apos;ve entered various fights with Brazilian banks over their threats to my software freedom in their Internet banking services. Back in 2002, the main threats were websites that required Internet Explorer, or the...</description>
@@ -247,14 +255,6 @@
       <description>Dois textos recentes ajudam a enxergar isso. Um é do Wall Street Journal, sobre gastosque não aparecem no balanço das empresas. O outro é do Financial Times, sobre a receitada The post A conta da inteligência artificial é maior do que aparece appeared first on Blog 4Linux .</description>
       <pubDate>Fri, 13 Nov 2026 03:40:17 -0000</pubDate>
       <guid isPermaLink="false">https://blog.4linux.com.br/?p=13931</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
-    </item>
-    <item>
-      <title>[4Linux] Zabbix 8.0 LTS: o que muda na versão open source</title>
-      <link>https://blog.4linux.com.br/compartilhando-conhecimento-de-ia-zabbix-8-0-lts-o-que-muda-na-versao-open-source/</link>
-      <description>O Zabbix 8.0 LTS chegou com uma lista enorme de evoluções. Mapeamos os 11 principais motivos para você ficar por dentro e entender por que o 8.0 faz tanta diferença The post Zabbix 8.0 LTS: o que muda na versão open source appeared first on Blog 4Linux .</description>
-      <pubDate>Fri, 13 Nov 2026 03:11:15 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13938</guid>
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
   </channel>
