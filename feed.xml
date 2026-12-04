@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Thu, 03 Dec 2026 04:37:19 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:44:09 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -106,126 +106,6 @@
       <source url="https://feeds.feedburner.com/linuxtoday/linux">Linux Today</source>
     </item>
     <item>
-      <title>[LWN] this early-November patch series</title>
-      <link>https://lwn.net/ml/all/20261102112549.714541309@infradead.org</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/ml/all/20261102112549.714541309@infradead.org</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1110591/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1110591/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] RSA</title>
-      <link>https://en.wikipedia.org/wiki/RSA_cryptosystem</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
-      <guid isPermaLink="false">https://en.wikipedia.org/wiki/RSA_cryptosystem</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1110270/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1110270/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] switched to DNF5</title>
-      <link>https://lwn.net/Articles/969640/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:19 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/969640/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
-      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
-      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
-      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] LF Research Launches 2027 Series of Studies and Opens Call for Sponsors</title>
-      <link>https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:15 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/lf-research-launches-2027-series-of-studies-and-opens-call-for-sponsors</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Site mostra quais satélites passaram sobre sua região nos últimos dias</title>
-      <link>https://www.vivaolinux.com.br/noticia/site-mostra-quais-satelites-passaram-sobre-sua-regiao-nos-ultimos-dias/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/site-mostra-quais-satelites-passaram-sobre-sua-regiao-nos-ultimos-dias/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Falha no kernel Linux pode dar root via USB sem login ou clique</title>
-      <link>https://www.vivaolinux.com.br/noticia/falha-no-kernel-linux-pode-dar-root-via-usb-sem-login-ou-clique/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/falha-no-kernel-linux-pode-dar-root-via-usb-sem-login-ou-clique/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Por dentro do Linux: arquitetura, kernel e os mecanismos que sustentam a computação moderna.</title>
-      <link>https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Por-dentro-do-Linux-arquitetura-kernel-e-os-mecanismos-que-sustentam-a-computacao-moderna/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Driver aberto para GPUs Nvidia no Linux promete desempenho maior e menos bloqueios de software</title>
-      <link>https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/driver-aberto-para-gpus-nvidia-no-linux-promete-desempenho-maior-e-menos-bloqueios-de-software/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Colunas: um gerenciador de arquivos para Linux</title>
-      <link>https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</link>
-      <description></description>
-      <pubDate>Thu, 03 Dec 2026 04:37:14 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Colunas-um-gerenciador-de-arquivos-para-Linux/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
       <title>[FSFLA] Suitable Online Bank(rupt)ing</title>
       <link>http://www.fsfla.org/ikiwiki/texto/bancarrota.en.html</link>
       <description>Suitable Online Bank(rupt)ing Alexandre Oliva For the past couple of decades, I&apos;ve entered various fights with Brazilian banks over their threats to my software freedom in their Internet banking services. Back in 2002, the main threats were websites that required Internet Explorer, or the...</description>
@@ -256,6 +136,126 @@
       <pubDate>Fri, 13 Nov 2026 03:40:17 -0000</pubDate>
       <guid isPermaLink="false">https://blog.4linux.com.br/?p=13931</guid>
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[LWN] Static-site generators</title>
+      <link>https://en.wikipedia.org/wiki/Static_site_generator</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:09 -0000</pubDate>
+      <guid isPermaLink="false">https://en.wikipedia.org/wiki/Static_site_generator</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1109473/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:09 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1109473/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] this early-November patch series</title>
+      <link>https://lwn.net/ml/all/20261102112549.714541309@infradead.org</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:09 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/ml/all/20261102112549.714541309@infradead.org</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1110591/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:09 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1110591/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] RSA</title>
+      <link>https://en.wikipedia.org/wiki/RSA_cryptosystem</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:09 -0000</pubDate>
+      <guid isPermaLink="false">https://en.wikipedia.org/wiki/RSA_cryptosystem</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:04 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:04 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
+      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:04 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:04 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
+      <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:04 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] ATENÇÃO: Fortnite chega ao Linux em beta com Easy Anti-Cheat ajustado para o Proton</title>
+      <link>https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:03 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Observações sobre a conversão de imagem em vídeo: o primeiro quadro carrega a maior parte da intenção</title>
+      <link>https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:03 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Torres de transmissão rurais: perguntas de aterramento e faixa de servidão antes de fechar o projeto</title>
+      <link>https://www.vivaolinux.com.br/artigo/Torres-de-transmissao-rurais-perguntas-de-aterramento-e-faixa-de-servidao-antes-de-fechar-o-projeto/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:03 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Torres-de-transmissao-rurais-perguntas-de-aterramento-e-faixa-de-servidao-antes-de-fechar-o-projeto/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] pg_dump não salva os usuários do banco: inclua o pg_dumpall --globals-only no seu backup</title>
+      <link>https://www.vivaolinux.com.br/dica/pg-dump-nao-salva-os-usuarios-do-banco-inclua-o-pg-dumpall-globals-only-no-seu-backup/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:03 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/pg-dump-nao-salva-os-usuarios-do-banco-inclua-o-pg-dumpall-globals-only-no-seu-backup/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Como verificar tamanho e duração de um vídeo com ffprobe no Linux</title>
+      <link>https://www.vivaolinux.com.br/artigo/Como-verificar-tamanho-e-duracao-de-um-video-com-ffprobe-no-Linux/</link>
+      <description></description>
+      <pubDate>Fri, 04 Dec 2026 05:44:03 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Como-verificar-tamanho-e-duracao-de-um-video-com-ffprobe-no-Linux/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
   </channel>
 </rss>
