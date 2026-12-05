@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Sat, 05 Dec 2026 14:00:59 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:10:00 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -117,7 +117,7 @@
       <title>[LWN] This patch series</title>
       <link>https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:59 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:10:00 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -125,7 +125,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1111121/</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:59 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:10:00 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1111121/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -133,7 +133,7 @@
       <title>[LWN] Static-site generators</title>
       <link>https://en.wikipedia.org/wiki/Static_site_generator</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:59 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:10:00 -0000</pubDate>
       <guid isPermaLink="false">https://en.wikipedia.org/wiki/Static_site_generator</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -141,7 +141,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1109473/</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:59 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:10:00 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1109473/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -149,55 +149,15 @@
       <title>[LWN] this early-November patch series</title>
       <link>https://lwn.net/ml/all/20261102112549.714541309@infradead.org</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:59 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:10:00 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/ml/all/20261102112549.714541309@infradead.org</guid>
       <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] UtiliProbr: geradores e calculadoras online para testes, cálculos rápidos e dados fictícios</title>
-      <link>https://www.vivaolinux.com.br/dica/UtiliPro-geradores-e-calculadoras-online-para-testes-calculos-rapidos-e-dados-ficticios/</link>
-      <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/UtiliPro-geradores-e-calculadoras-online-para-testes-calculos-rapidos-e-dados-ficticios/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] ATENÇÃO: Fortnite chega ao Linux em beta com Easy Anti-Cheat ajustado para o Proton</title>
-      <link>https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</link>
-      <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Observações sobre a conversão de imagem em vídeo: o primeiro quadro carrega a maior parte da intenção</title>
-      <link>https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</link>
-      <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Torres de transmissão rurais: perguntas de aterramento e faixa de servidão antes de fechar o projeto</title>
-      <link>https://www.vivaolinux.com.br/artigo/Torres-de-transmissao-rurais-perguntas-de-aterramento-e-faixa-de-servidao-antes-de-fechar-o-projeto/</link>
-      <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Torres-de-transmissao-rurais-perguntas-de-aterramento-e-faixa-de-servidao-antes-de-fechar-o-projeto/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] pg_dump não salva os usuários do banco: inclua o pg_dumpall --globals-only no seu backup</title>
-      <link>https://www.vivaolinux.com.br/dica/pg-dump-nao-salva-os-usuarios-do-banco-inclua-o-pg-dumpall-globals-only-no-seu-backup/</link>
-      <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/pg-dump-nao-salva-os-usuarios-do-banco-inclua-o-pg-dumpall-globals-only-no-seu-backup/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:09:55 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -205,7 +165,7 @@
       <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
       <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:09:55 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -213,7 +173,7 @@
       <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
       <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:09:55 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -221,7 +181,7 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:09:55 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -229,9 +189,49 @@
       <title>[Linux Foundation] The Evolution of Commercial Open Source Software</title>
       <link>https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 14:00:56 -0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:09:55 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/the-evolution-of-commercial-open-source-software</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] SDK Hyperliquid API para Node.js: ler as execuções recentes de um endereço com getUserFills</title>
+      <link>https://www.vivaolinux.com.br/dica/SDK-Hyperliquid-API-para-Nodejs-ler-as-execucoes-recentes-de-um-endereco-com-getUserFills/</link>
+      <description></description>
+      <pubDate>Sat, 05 Dec 2026 22:09:54 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/SDK-Hyperliquid-API-para-Nodejs-ler-as-execucoes-recentes-de-um-endereco-com-getUserFills/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] BrisaSync — Um cliente de nuvem para Google Drive, OneDrive, Dropbox e Nextcloud</title>
+      <link>https://www.vivaolinux.com.br/noticia/brisasync-um-cliente-de-nuvem-para-google-drive-onedrive-dropbox-e-nextcloud/</link>
+      <description></description>
+      <pubDate>Sat, 05 Dec 2026 22:09:54 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/brisasync-um-cliente-de-nuvem-para-google-drive-onedrive-dropbox-e-nextcloud/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] UtiliProbr: geradores e calculadoras online para testes, cálculos rápidos e dados fictícios</title>
+      <link>https://www.vivaolinux.com.br/dica/UtiliPro-geradores-e-calculadoras-online-para-testes-calculos-rapidos-e-dados-ficticios/</link>
+      <description></description>
+      <pubDate>Sat, 05 Dec 2026 22:09:54 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/UtiliPro-geradores-e-calculadoras-online-para-testes-calculos-rapidos-e-dados-ficticios/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] ATENÇÃO: Fortnite chega ao Linux em beta com Easy Anti-Cheat ajustado para o Proton</title>
+      <link>https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</link>
+      <description></description>
+      <pubDate>Sat, 05 Dec 2026 22:09:54 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/atencao-fortnite-chega-ao-linux-em-beta-com-easy-anti-cheat-ajustado-para-o-proton/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Observações sobre a conversão de imagem em vídeo: o primeiro quadro carrega a maior parte da intenção</title>
+      <link>https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</link>
+      <description></description>
+      <pubDate>Sat, 05 Dec 2026 22:09:54 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Observacoes-sobre-a-conversao-de-imagem-em-video-o-primeiro-quadro-carrega-a-maior-parte-da-intencao/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[FSFLA] 6point4.en</title>
