@@ -13,26 +13,10 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Thu, 10 Dec 2026 05:29:18 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:59:55 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-      <title>[4Linux] A inteligência das abelhas Mamangava e o tamanho das IAs</title>
-      <link>https://blog.4linux.com.br/ia-para-maiores-a-inteligencia-das-abelhas-mamangava-e-o-tamanho-das-ias/</link>
-      <description>Um estudo publicado esta semana (19/11/26) na revista Science mostra uma inteligência sofisticada das abelhas Mamangava. A matéria foi publicada também na folha de São Paulo pelo jornalista especializado em The post A inteligência das abelhas Mamangava e o tamanho das IAs appeared first on Blog...</description>
-      <pubDate>Wed, 25 Nov 2026 16:27:50 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13978</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
-    </item>
-    <item>
-      <title>[4Linux] A Evolução para a Alta Disponibilidade (HA) na Observabilidade</title>
-      <link>https://blog.4linux.com.br/a-evolucao-para-a-alta-disponibilidade-ha-na-observabilidade/</link>
-      <description>Entenda as vantagens, benefícios a longo prazo e os desafios técnicos de escalar seu ambiente de monitoramento. The post A Evolução para a Alta Disponibilidade (HA) na Observabilidade appeared first on Blog 4Linux .</description>
-      <pubDate>Wed, 18 Nov 2026 18:02:47 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13434</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
-    </item>
     <item>
       <title>[FSFLA] IRPF-Livre 2023 released</title>
       <link>http://www.fsfla.org/ikiwiki/anuncio/2023-05-IRPF-Livre-2023.en.html</link>
@@ -66,18 +50,26 @@
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
     <item>
-      <title>[4Linux] Fundamentos de Containers: Do zero ao seu primeiro deploy — conheça o novo curso da 4Linux</title>
-      <link>https://blog.4linux.com.br/fundamentos-de-containers-do-zero-ao-seu-primeiro-deploy-conheca-o-novo-curso-da-4linux/</link>
-      <description>Poucas tecnologias mudaram tanto a forma de construir e entregar software quanto os containers. Eles estão no pipeline de integração contínua, nos clusters Kubernetes que sustentam aplicações em produção, no The post Fundamentos de Containers: Do zero ao seu primeiro deploy — conheça o novo curso...</description>
-      <pubDate>Wed, 02 Dec 2026 14:45:17 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13995</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+      <title>[LWN] removal of the big kernel lock</title>
+      <link>https://lwn.net/Articles/424657/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:55 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/424657/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1111617/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:55 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1111617/</guid>
+      <source url="https://lwn.net/">LWN</source>
     </item>
     <item>
       <title>[LWN] hierarchical constant bandwidth server</title>
       <link>https://lwn.net/Articles/1024757/</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:18 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:55 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1024757/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -85,7 +77,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1110599/</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:18 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:55 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1110599/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -93,71 +85,15 @@
       <title>[LWN] critical security flaw</title>
       <link>https://security-tracker.debian.org/tracker/CVE-2026-109518</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:18 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:55 -0000</pubDate>
       <guid isPermaLink="false">https://security-tracker.debian.org/tracker/CVE-2026-109518</guid>
       <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1108845/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:18 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1108845/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Open Source Summit Europe</title>
-      <link>https://events.linuxfoundation.org/open-source-summit-europe/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:18 -0000</pubDate>
-      <guid isPermaLink="false">https://events.linuxfoundation.org/open-source-summit-europe/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Arquivos Bloqueados pelo Gmail</title>
-      <link>https://www.vivaolinux.com.br/dica/Arquivos-Bloqueados-pelo-Gmail/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Arquivos-Bloqueados-pelo-Gmail/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Nvidia, OpenAI e Microsoft querem aproximar agentes de IA com um consórcio de interoperabilidade</title>
-      <link>https://www.vivaolinux.com.br/noticia/nvidia-openai-e-microsoft-querem-aproximar-agentes-de-ia-com-um-consorcio-de-interoperabilidade/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/nvidia-openai-e-microsoft-querem-aproximar-agentes-de-ia-com-um-consorcio-de-interoperabilidade/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] libzupt: como usar criptografia pós-quântica com 5 linhas de código.</title>
-      <link>https://www.vivaolinux.com.br/artigo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/libzupt-como-usar-criptografia-pos-quantica-com-5-linhas-de-codigo/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Dica de Ferramenta: Conheça o Penelope para Conexões Reversas Eficientes</title>
-      <link>https://www.vivaolinux.com.br/dica/Dica-de-Ferramenta-Conheca-o-Penelope-para-Conexoes-Reversas-Eficientes/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Dica-de-Ferramenta-Conheca-o-Penelope-para-Conexoes-Reversas-Eficientes/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] BOMBA!!! Anthropic e OpenAI dizem ter encontrado falhas em parte da criptografia usada na internet</title>
-      <link>https://www.vivaolinux.com.br/noticia/bomba-anthropic-e-openai-dizem-ter-encontrado-falhas-em-parte-da-criptografia-usada-na-internet/</link>
-      <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/bomba-anthropic-e-openai-dizem-ter-encontrado-falhas-em-parte-da-criptografia-usada-na-internet/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
       <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:51 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -165,7 +101,7 @@
       <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:51 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -173,7 +109,7 @@
       <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
       <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:51 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -181,7 +117,7 @@
       <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
       <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:51 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -189,9 +125,81 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
       <description></description>
-      <pubDate>Thu, 10 Dec 2026 05:29:13 -0000</pubDate>
+      <pubDate>Thu, 10 Dec 2026 21:59:51 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Presidente da Microsoft adverte que as IAs fugiram do controle e estão conversando em &quot;neuralês&quot;</title>
+      <link>https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:50 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Fiscalização por IA: o que o caso de 8 câmeras e 29.000 infrações mostra sobre precisão e energia</title>
+      <link>https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:50 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Verificando uma pasta de textos com uma API de detecção de IA usando curl e jq</title>
+      <link>https://www.vivaolinux.com.br/artigo/Verificando-uma-pasta-de-textos-com-uma-API-de-deteccao-de-IA-usando-curl-e-jq/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:50 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Verificando-uma-pasta-de-textos-com-uma-API-de-deteccao-de-IA-usando-curl-e-jq/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Programa de indicação do iMe Ads: como ganhar recomendando anúncios no Telegram</title>
+      <link>https://www.vivaolinux.com.br/artigo/Programa-de-indicacao-do-iMe-Ads-como-ganhar-recomendando-anuncios-no-Telegram/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:50 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Programa-de-indicacao-do-iMe-Ads-como-ganhar-recomendando-anuncios-no-Telegram/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] OpenSuse Americas Summit 2027 já possui data e local</title>
+      <link>https://www.vivaolinux.com.br/noticia/opensuse-americas-summit-2027-ja-possui-data-e-local/</link>
+      <description></description>
+      <pubDate>Thu, 10 Dec 2026 21:59:50 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/opensuse-americas-summit-2027-ja-possui-data-e-local/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] pgvector: Busca Vetorial no PostgreSQL para Aplicações de IA</title>
+      <link>https://blog.4linux.com.br/pgvector-busca-vetorial-no-postgresql-para-aplicacoes-de-ia/</link>
+      <description>The post pgvector: Busca Vetorial no PostgreSQL para Aplicações de IA appeared first on Blog 4Linux .</description>
+      <pubDate>Thu, 10 Dec 2026 16:48:21 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13398</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] Como validar uma Migração de Banco de Dados antes de entregar para o Cliente</title>
+      <link>https://blog.4linux.com.br/como-validar-uma-migracao-de-banco-de-dados-antes-de-entregar-para-o-cliente/</link>
+      <description>The post Como validar uma Migração de Banco de Dados antes de entregar para o Cliente appeared first on Blog 4Linux .</description>
+      <pubDate>Thu, 10 Dec 2026 16:33:26 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13641</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] Inteligência Artificial e Big Data</title>
+      <link>https://blog.4linux.com.br/inteligencia-artificial-e-big-data/</link>
+      <description>The post Inteligência Artificial e Big Data appeared first on Blog 4Linux .</description>
+      <pubDate>Thu, 10 Dec 2026 16:18:38 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13462</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[4Linux] Query Insights no Cloud SQL: observabilidade nativa de queries para PostgreSQL, MySQL e SQL Server</title>
+      <link>https://blog.4linux.com.br/query-insights-no-cloud-sql-observabilidade-nativa-de-queries-para-postgresql-mysql-e-sql-server/</link>
+      <description>Identificar queries lentas em produção costuma ser um trabalho investigativo demorado. O Query Insights, recurso nativo do Cloud SQL, transforma esse processo em uma análise visual e centralizada, disponível para The post Query Insights no Cloud SQL: observabilidade nativa de queries para...</description>
+      <pubDate>Thu, 10 Dec 2026 15:36:46 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13401</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
     <item>
       <title>[Linux Today] Pangolin Reverse Proxy Moves to Dual Licensing With New Enterprise Edition</title>
@@ -248,14 +256,6 @@
       <pubDate>Mon, 26 Jun 2023 01:43:38 -0000</pubDate>
       <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</guid>
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
-    </item>
-    <item>
-      <title>[4Linux] Curso de Segurança em Cluster Kubernetes CKS da 4Linux está de cara nova: conheça todas as novidades</title>
-      <link>https://blog.4linux.com.br/curso-de-seguranca-em-cluster-kubernetes-cks-da-4linux-esta-de-cara-nova-conheca-todas-as-novidades/</link>
-      <description>A segurança em ambientes Kubernetes se tornou uma das principais preocupações das empresas que utilizam Containers e arquiteturas de microsserviços. Com aplicações cada vez mais distribuídas, proteger apenas a infraestrutura The post Curso de Segurança em Cluster Kubernetes CKS da 4Linux está de...</description>
-      <pubDate>Fri, 13 Nov 2026 17:48:18 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=13913</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
   </channel>
 </rss>
