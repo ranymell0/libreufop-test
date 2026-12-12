@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Fri, 11 Dec 2026 11:29:57 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:13:13 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -130,18 +130,26 @@
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
     <item>
-      <title>[FSFLA] 6point4.en</title>
-      <link>http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</link>
-      <description>When I&apos;m Six Point Four Jason Self with a little help from my friend Alex Oliva When I get older, losing more bugs , In today&apos;s release, Will you still be sending me your problem reports, kernel patches, boot me with grub? Will you rejoice, and cheer for my might, Weeding out the blobs? Will you...</description>
-      <pubDate>Mon, 26 Jun 2023 01:43:38 -0000</pubDate>
-      <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</guid>
-      <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
+      <title>[LWN] rotating staircase deadline scheduler</title>
+      <link>https://lwn.net/Articles/224865/</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:13 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/224865/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1112689/</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:13 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1112689/</guid>
+      <source url="https://lwn.net/">LWN</source>
     </item>
     <item>
       <title>[LWN] removal of the big kernel lock</title>
       <link>https://lwn.net/Articles/424657/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:57 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:13 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/424657/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -149,7 +157,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1111617/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:57 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:13 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1111617/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -157,71 +165,15 @@
       <title>[LWN] hierarchical constant bandwidth server</title>
       <link>https://lwn.net/Articles/1024757/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:57 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:13 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1024757/</guid>
       <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1110599/</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:57 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1110599/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] critical security flaw</title>
-      <link>https://security-tracker.debian.org/tracker/CVE-2026-109518</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:57 -0000</pubDate>
-      <guid isPermaLink="false">https://security-tracker.debian.org/tracker/CVE-2026-109518</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
-      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
-      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
-      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
-      <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
     <item>
       <title>[Viva o Linux] Presidente da Microsoft adverte que as IAs fugiram do controle e estão conversando em &quot;neuralês&quot;</title>
       <link>https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:51 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -229,7 +181,7 @@
       <title>[Viva o Linux] Fiscalização por IA: o que o caso de 8 câmeras e 29.000 infrações mostra sobre precisão e energia</title>
       <link>https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:51 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -237,7 +189,7 @@
       <title>[Viva o Linux] Verificando uma pasta de textos com uma API de detecção de IA usando curl e jq</title>
       <link>https://www.vivaolinux.com.br/artigo/Verificando-uma-pasta-de-textos-com-uma-API-de-deteccao-de-IA-usando-curl-e-jq/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:51 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Verificando-uma-pasta-de-textos-com-uma-API-de-deteccao-de-IA-usando-curl-e-jq/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -245,7 +197,7 @@
       <title>[Viva o Linux] Programa de indicação do iMe Ads: como ganhar recomendando anúncios no Telegram</title>
       <link>https://www.vivaolinux.com.br/artigo/Programa-de-indicacao-do-iMe-Ads-como-ganhar-recomendando-anuncios-no-Telegram/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:51 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Programa-de-indicacao-do-iMe-Ads-como-ganhar-recomendando-anuncios-no-Telegram/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -253,9 +205,57 @@
       <title>[Viva o Linux] OpenSuse Americas Summit 2027 já possui data e local</title>
       <link>https://www.vivaolinux.com.br/noticia/opensuse-americas-summit-2027-ja-possui-data-e-local/</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:29:51 -0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/opensuse-americas-summit-2027-ja-possui-data-e-local/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
+      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
+      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
+      <description></description>
+      <pubDate>Sat, 12 Dec 2026 05:13:08 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[FSFLA] 6point4.en</title>
+      <link>http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</link>
+      <description>When I&apos;m Six Point Four Jason Self with a little help from my friend Alex Oliva When I get older, losing more bugs , In today&apos;s release, Will you still be sending me your problem reports, kernel patches, boot me with grub? Will you rejoice, and cheer for my might, Weeding out the blobs? Will you...</description>
+      <pubDate>Mon, 26 Jun 2023 01:43:38 -0000</pubDate>
+      <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</guid>
+      <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
   </channel>
 </rss>
