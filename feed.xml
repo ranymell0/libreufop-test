@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Mon, 14 Dec 2026 16:54:47 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:10:06 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -48,6 +48,126 @@
       <pubDate>Wed, 09 Dec 2026 13:51:38 -0000</pubDate>
       <guid isPermaLink="false">https://blog.4linux.com.br/?p=14010</guid>
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[LWN] guiding principles</title>
+      <link>https://en.opensuse.org/openSUSE:Guiding_principles</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:06 -0000</pubDate>
+      <guid isPermaLink="false">https://en.opensuse.org/openSUSE:Guiding_principles</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1112708/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:06 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1112708/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] rotating staircase deadline scheduler</title>
+      <link>https://lwn.net/Articles/224865/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:06 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/224865/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1112689/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:06 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1112689/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] removal of the big kernel lock</title>
+      <link>https://lwn.net/Articles/424657/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:06 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/424657/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
+      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
+      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Criando seu próprio overlay no Gentoo</title>
+      <link>https://www.vivaolinux.com.br/dica/Criando-seu-proprio-overlay-no-Gentoo/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:09:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Criando-seu-proprio-overlay-no-Gentoo/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] DOOM Retro no Gentoo pelo xerxes-overlay</title>
+      <link>https://www.vivaolinux.com.br/dica/DOOM-Retro-no-Gentoo-pelo-xerxes-overlay/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:09:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/DOOM-Retro-no-Gentoo-pelo-xerxes-overlay/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] IA não vai matar o open source; o risco é esgotar o mantenedor</title>
+      <link>https://www.vivaolinux.com.br/noticia/ia-nao-vai-matar-o-open-source-o-risco-e-esgotar-o-mantenedor/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:09:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ia-nao-vai-matar-o-open-source-o-risco-e-esgotar-o-mantenedor/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] O retorno intelectual sobre o investimento em inteligência artificial</title>
+      <link>https://www.vivaolinux.com.br/artigo/O-retorno-intelectual-sobre-o-investimento-em-inteligencia-artificial/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:09:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/O-retorno-intelectual-sobre-o-investimento-em-inteligencia-artificial/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Proxy transparente no Linux: tun2socks, redsocks e nftables na prática</title>
+      <link>https://www.vivaolinux.com.br/artigo/Proxy-transparente-no-Linux-tun2socks-redsocks-e-nftables-na-pratica/</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 13:09:59 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Proxy-transparente-no-Linux-tun2socks-redsocks-e-nftables-na-pratica/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[4Linux] pgvector: Busca Vetorial no PostgreSQL para Aplicações de IA</title>
@@ -136,126 +256,6 @@
       <pubDate>Mon, 26 Jun 2023 01:43:38 -0000</pubDate>
       <guid isPermaLink="false">http://www.fsfla.org/ikiwiki/selibre/linux-libre/6point4.en.html</guid>
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
-    </item>
-    <item>
-      <title>[LWN] rotating staircase deadline scheduler</title>
-      <link>https://lwn.net/Articles/224865/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:47 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/224865/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1112689/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:47 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1112689/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] removal of the big kernel lock</title>
-      <link>https://lwn.net/Articles/424657/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:47 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/424657/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1111617/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:47 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1111617/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] hierarchical constant bandwidth server</title>
-      <link>https://lwn.net/Articles/1024757/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:47 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1024757/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] IA não vai matar o open source; o risco é esgotar o mantenedor</title>
-      <link>https://www.vivaolinux.com.br/noticia/ia-nao-vai-matar-o-open-source-o-risco-e-esgotar-o-mantenedor/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ia-nao-vai-matar-o-open-source-o-risco-e-esgotar-o-mantenedor/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] O retorno intelectual sobre o investimento em inteligência artificial</title>
-      <link>https://www.vivaolinux.com.br/artigo/O-retorno-intelectual-sobre-o-investimento-em-inteligencia-artificial/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/O-retorno-intelectual-sobre-o-investimento-em-inteligencia-artificial/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Proxy transparente no Linux: tun2socks, redsocks e nftables na prática</title>
-      <link>https://www.vivaolinux.com.br/artigo/Proxy-transparente-no-Linux-tun2socks-redsocks-e-nftables-na-pratica/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Proxy-transparente-no-Linux-tun2socks-redsocks-e-nftables-na-pratica/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Presidente da Microsoft adverte que as IAs fugiram do controle e estão conversando em &quot;neuralês&quot;</title>
-      <link>https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Presidente-da-Microsoft-adverte-que-as-IAs-fugiram-do-controle-e-estao-conversando-em-neurales/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Fiscalização por IA: o que o caso de 8 câmeras e 29.000 infrações mostra sobre precisão e energia</title>
-      <link>https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Fiscalizacao-por-IA-o-que-o-caso-de-8-cameras-e-29000-infracoes-mostra-sobre-precisao-e-energia/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
-      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
-      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
-      <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: November 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</link>
-      <description></description>
-      <pubDate>Mon, 14 Dec 2026 16:54:40 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
   </channel>
 </rss>
