@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Wed, 16 Dec 2026 23:47:19 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:49:04 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -42,10 +42,18 @@
       <source url="https://www.fsfla.org/ikiwiki/index.all.rss">FSFLA</source>
     </item>
     <item>
+      <title>[4Linux] Atualização do curso Log Analytics: Da Auditoria à Análise com IA</title>
+      <link>https://blog.4linux.com.br/atualizacao-do-curso-log-analytics-da-auditoria-a-analise-com-ia/</link>
+      <description>Todo incidente deixa rastro. Um acesso indevido, um serviço que caiu de madrugada, um usuário criado sem autorização: tudo isso fica registrado em algum log. O problema é que, na The post Atualização do curso Log Analytics: Da Auditoria à Análise com IA appeared first on Blog 4Linux .</description>
+      <pubDate>Wed, 09 Dec 2026 13:51:38 -0000</pubDate>
+      <guid isPermaLink="false">https://blog.4linux.com.br/?p=14010</guid>
+      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
       <title>[LWN] proposed</title>
       <link>https://lwn.net/Articles/875441/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:19 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:04 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/875441/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -53,7 +61,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1112333/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:19 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:04 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1112333/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -61,7 +69,7 @@
       <title>[LWN] bpf_throw()</title>
       <link>https://lwn.net/Articles/938435/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:19 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:04 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/938435/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -69,7 +77,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1112695/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:19 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:04 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1112695/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -77,7 +85,7 @@
       <title>[LWN] guiding principles</title>
       <link>https://en.opensuse.org/openSUSE:Guiding_principles</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:19 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:04 -0000</pubDate>
       <guid isPermaLink="false">https://en.opensuse.org/openSUSE:Guiding_principles</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -85,7 +93,7 @@
       <title>[Viva o Linux] Apple adia funções de IA no Apple Watch após críticas por privacidade</title>
       <link>https://www.vivaolinux.com.br/noticia/apple-adia-funcoes-de-ia-no-apple-watch-apos-criticas-por-privacidade/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apple-adia-funcoes-de-ia-no-apple-watch-apos-criticas-por-privacidade/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -93,7 +101,7 @@
       <title>[Viva o Linux] Kdenlive 26.12 chega com editor de títulos turbinado e mais foco em portabilidade de projetos</title>
       <link>https://www.vivaolinux.com.br/noticia/kdenlive-26-12-chega-com-editor-de-titulos-turbinado-e-mais-foco-em-portabilidade-de-projetos/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/kdenlive-26-12-chega-com-editor-de-titulos-turbinado-e-mais-foco-em-portabilidade-de-projetos/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -101,7 +109,7 @@
       <title>[Viva o Linux] A melhor edição de imagem por IA é a mais contida</title>
       <link>https://www.vivaolinux.com.br/artigo/The-Best-AI-Image-Edit-Is-the-Smallest-One/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/The-Best-AI-Image-Edit-Is-the-Smallest-One/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -109,7 +117,7 @@
       <title>[Viva o Linux] Professora de música em Belo Horizonte separa duas turmas no iPad da sala: ROMs, snapshots e janelas no ALink Space</title>
       <link>https://www.vivaolinux.com.br/artigo/Professora-de-musica-em-Belo-Horizonte-separa-duas-turmas-no-iPad-da-sala-ROMs-snapshots-e-janelas-no-ALink-Space/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Professora-de-musica-em-Belo-Horizonte-separa-duas-turmas-no-iPad-da-sala-ROMs-snapshots-e-janelas-no-ALink-Space/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -117,7 +125,7 @@
       <title>[Viva o Linux] OpenCode + DeepSeek: transforme seu terminal em um assistente de IA para infraestrutura e TI!</title>
       <link>https://www.vivaolinux.com.br/artigo/OpenCode-DeepSeek-transforme-seu-terminal-em-um-assistente-de-IA-para-infraestrutura-e-TI/</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/OpenCode-DeepSeek-transforme-seu-terminal-em-um-assistente-de-IA-para-infraestrutura-e-TI/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -125,7 +133,7 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -133,7 +141,7 @@
       <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
       <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -141,7 +149,7 @@
       <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -149,7 +157,7 @@
       <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
       <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -157,17 +165,9 @@
       <title>[Linux Foundation] Innovation at Speed: New Insights from the 2026 State of Open Source in Financial Services</title>
       <link>https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 23:47:14 -0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:49:00 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/innovation-at-speed-new-insights-from-the-2026-state-of-open-source-in-financial-services</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[4Linux] Atualização do curso Log Analytics: Da Auditoria à Análise com IA</title>
-      <link>https://blog.4linux.com.br/atualizacao-do-curso-log-analytics-da-auditoria-a-analise-com-ia/</link>
-      <description>Todo incidente deixa rastro. Um acesso indevido, um serviço que caiu de madrugada, um usuário criado sem autorização: tudo isso fica registrado em algum log. O problema é que, na The post Atualização do curso Log Analytics: Da Auditoria à Análise com IA appeared first on Blog 4Linux .</description>
-      <pubDate>Wed, 09 Dec 2026 13:51:38 -0000</pubDate>
-      <guid isPermaLink="false">https://blog.4linux.com.br/?p=14010</guid>
-      <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
     <item>
       <title>[4Linux] pgvector: Busca Vetorial no PostgreSQL para Aplicações de IA</title>
