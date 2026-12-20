@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Sun, 20 Dec 2026 01:41:46 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:38:54 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -133,7 +133,7 @@
       <title>[LWN] announced</title>
       <link>https://lwn.net/ml/all/xmqq5wwv92uq.fsf%40gitster.g/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:46 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:54 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/ml/all/xmqq5wwv92uq.fsf%40gitster.g/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -141,7 +141,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1113183/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:46 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:54 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1113183/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -149,7 +149,7 @@
       <title>[LWN] this patch series</title>
       <link>https://lwn.net/ml/all/20261207-work-fuse-userns_sysctl-v1-0-80c8613af5f9@kernel.org</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:46 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:54 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/ml/all/20261207-work-fuse-userns_sysctl-v1-0-80c8613af5f9@kernel.org</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -157,7 +157,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1112005/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:46 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:54 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1112005/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -165,7 +165,7 @@
       <title>[LWN] proposed</title>
       <link>https://lwn.net/Articles/875441/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:46 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:54 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/875441/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -173,7 +173,7 @@
       <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
       <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:42 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:49 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -181,7 +181,7 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:42 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:49 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -189,7 +189,7 @@
       <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
       <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:42 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:49 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -197,7 +197,7 @@
       <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:42 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:49 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -205,7 +205,7 @@
       <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
       <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:42 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:49 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -213,7 +213,7 @@
       <title>[Viva o Linux] IA local no terminal Linux com Ollama, otimizada para rodar na GPU</title>
       <link>https://www.vivaolinux.com.br/dica/IA-local-no-terminal-Linux-com-Ollama-otimizada-para-rodar-na-GPU/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:41 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/IA-local-no-terminal-Linux-com-Ollama-otimizada-para-rodar-na-GPU/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -221,7 +221,7 @@
       <title>[Viva o Linux] Colocar Mensagem no Terminal Linux</title>
       <link>https://www.vivaolinux.com.br/artigo/Colocar-Mensagem-no-Terminal-Linux/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:41 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Colocar-Mensagem-no-Terminal-Linux/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -229,7 +229,7 @@
       <title>[Viva o Linux] Gere chaves de API no terminal com prefixo e checksum</title>
       <link>https://www.vivaolinux.com.br/dica/Gere-chaves-de-API-no-terminal-com-prefixo-e-checksum/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:41 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Gere-chaves-de-API-no-terminal-com-prefixo-e-checksum/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -237,7 +237,7 @@
       <title>[Viva o Linux] Apple adia funções de IA no Apple Watch após críticas por privacidade</title>
       <link>https://www.vivaolinux.com.br/noticia/apple-adia-funcoes-de-ia-no-apple-watch-apos-criticas-por-privacidade/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:41 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/apple-adia-funcoes-de-ia-no-apple-watch-apos-criticas-por-privacidade/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -245,7 +245,7 @@
       <title>[Viva o Linux] Kdenlive 26.12 chega com editor de títulos turbinado e mais foco em portabilidade de projetos</title>
       <link>https://www.vivaolinux.com.br/noticia/kdenlive-26-12-chega-com-editor-de-titulos-turbinado-e-mais-foco-em-portabilidade-de-projetos/</link>
       <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:41:41 -0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:38:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/kdenlive-26-12-chega-com-editor-de-titulos-turbinado-e-mais-foco-em-portabilidade-de-projetos/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
