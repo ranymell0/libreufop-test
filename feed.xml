@@ -13,130 +13,10 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Wed, 23 Dec 2026 23:57:51 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:38:34 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
-    <item>
-      <title>[LWN] the predictions we made</title>
-      <link>https://lwn.net/Articles/1052269/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:51 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1052269/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1113188/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:51 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1113188/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] iterable unpacking with*</title>
-      <link>https://docs.python.org/3/reference/expressions.html#iterable-unpacking</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:51 -0000</pubDate>
-      <guid isPermaLink="false">https://docs.python.org/3/reference/expressions.html#iterable-unpacking</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1115141/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:51 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1115141/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] OpenTelemetry</title>
-      <link>https://opentelemetry.io/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:51 -0000</pubDate>
-      <guid isPermaLink="false">https://opentelemetry.io/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
-      <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:46 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:46 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
-      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:46 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:46 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
-      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:46 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] &quot;Ninguém consegue hackear microfilme&quot;: Kodak ressuscita formato de arquivamento analógico em meio à ameaça da IA</title>
-      <link>https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:45 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] GGUF dividido no Linux: descubra qual parte está faltando antes de abrir o modelo</title>
-      <link>https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:45 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Posto de controle de fronteira com 32 zonas off-grid: 16 câmeras, 32 detectores e NVR de 32 canais</title>
-      <link>https://www.vivaolinux.com.br/artigo/Posto-de-controle-de-fronteira-com-32-zonas-off-grid-16-cameras-32-detectores-e-NVR-de-32-canais/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:45 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Posto-de-controle-de-fronteira-com-32-zonas-off-grid-16-cameras-32-detectores-e-NVR-de-32-canais/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] JabutiOS</title>
-      <link>https://www.vivaolinux.com.br/artigo/JabutiOS/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:45 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/JabutiOS/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
-    <item>
-      <title>[Viva o Linux] Agora é fato: Kernel Linux 7.3 ganha status LTS e terá suporte até outubro de 2028</title>
-      <link>https://www.vivaolinux.com.br/noticia/agora-e-fato-kernel-linux-7-3-ganha-status-lts-e-tera-suporte-ate-outubro-de-2028/</link>
-      <description></description>
-      <pubDate>Wed, 23 Dec 2026 23:57:45 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/agora-e-fato-kernel-linux-7-3-ganha-status-lts-e-tera-suporte-ate-outubro-de-2028/</guid>
-      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
-    </item>
     <item>
       <title>[FSFLA] IRPF-Livre 2023 released</title>
       <link>http://www.fsfla.org/ikiwiki/anuncio/2023-05-IRPF-Livre-2023.en.html</link>
@@ -168,6 +48,126 @@
       <pubDate>Wed, 09 Dec 2026 13:51:38 -0000</pubDate>
       <guid isPermaLink="false">https://blog.4linux.com.br/?p=14010</guid>
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
+    </item>
+    <item>
+      <title>[LWN] the predictions we made</title>
+      <link>https://lwn.net/Articles/1052269/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:34 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1052269/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1113188/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:34 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1113188/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] iterable unpacking with*</title>
+      <link>https://docs.python.org/3/reference/expressions.html#iterable-unpacking</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:34 -0000</pubDate>
+      <guid isPermaLink="false">https://docs.python.org/3/reference/expressions.html#iterable-unpacking</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1115141/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:34 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1115141/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] OpenTelemetry</title>
+      <link>https://opentelemetry.io/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:34 -0000</pubDate>
+      <guid isPermaLink="false">https://opentelemetry.io/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
+      <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:31 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:31 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
+      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:31 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:31 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:31 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] FELIZ NATAL E PRÓSPERO ANO NOVO</title>
+      <link>https://www.vivaolinux.com.br/artigo/FELIZ-NATAL-E-PROSPERO-ANO-NOVO/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:30 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/FELIZ-NATAL-E-PROSPERO-ANO-NOVO/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Forense rápida em WordPress invadido: logs, cron e arquivos que eu olho primeiro</title>
+      <link>https://www.vivaolinux.com.br/artigo/Forense-rapida-em-WordPress-invadido-logs-cron-e-arquivos-que-eu-olho-primeiro/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:30 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Forense-rapida-em-WordPress-invadido-logs-cron-e-arquivos-que-eu-olho-primeiro/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] &quot;Ninguém consegue hackear microfilme&quot;: Kodak ressuscita formato de arquivamento analógico em meio à ameaça da IA</title>
+      <link>https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:30 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] GGUF dividido no Linux: descubra qual parte está faltando antes de abrir o modelo</title>
+      <link>https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:30 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Viva o Linux] Posto de controle de fronteira com 32 zonas off-grid: 16 câmeras, 32 detectores e NVR de 32 canais</title>
+      <link>https://www.vivaolinux.com.br/artigo/Posto-de-controle-de-fronteira-com-32-zonas-off-grid-16-cameras-32-detectores-e-NVR-de-32-canais/</link>
+      <description></description>
+      <pubDate>Thu, 24 Dec 2026 05:38:30 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Posto-de-controle-de-fronteira-com-32-zonas-off-grid-16-cameras-32-detectores-e-NVR-de-32-canais/</guid>
+      <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
       <title>[4Linux] pgvector: Busca Vetorial no PostgreSQL para Aplicações de IA</title>
