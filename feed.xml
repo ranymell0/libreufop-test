@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Sat, 26 Dec 2026 04:46:58 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:27:43 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -133,7 +133,7 @@
       <title>[LWN] 7.4 kernel release announcement</title>
       <link>https://lwn.net/Articles/1115195/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:58 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1115195/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -141,7 +141,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1115624/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:58 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1115624/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -149,7 +149,7 @@
       <title>[LWN] the predictions we made</title>
       <link>https://lwn.net/Articles/1052269/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:58 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1052269/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -157,7 +157,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1113188/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:58 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:43 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1113188/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -165,55 +165,15 @@
       <title>[LWN] iterable unpacking with*</title>
       <link>https://docs.python.org/3/reference/expressions.html#iterable-unpacking</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:58 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:43 -0000</pubDate>
       <guid isPermaLink="false">https://docs.python.org/3/reference/expressions.html#iterable-unpacking</guid>
       <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
-      <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
-      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
-      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
-    </item>
-    <item>
-      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
-      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
-      <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:52 -0000</pubDate>
-      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
-      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
     <item>
       <title>[Viva o Linux] Como atualizar o /etc/hosts ao trocar de rede com o NetworkManager</title>
       <link>https://www.vivaolinux.com.br/dica/Como-atualizar-o-etchosts-ao-trocar-de-rede-com-o-NetworkManager/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:51 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Como-atualizar-o-etchosts-ao-trocar-de-rede-com-o-NetworkManager/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -221,7 +181,7 @@
       <title>[Viva o Linux] FELIZ NATAL E PRÓSPERO ANO NOVO</title>
       <link>https://www.vivaolinux.com.br/artigo/FELIZ-NATAL-E-PROSPERO-ANO-NOVO/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:51 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/FELIZ-NATAL-E-PROSPERO-ANO-NOVO/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -229,7 +189,7 @@
       <title>[Viva o Linux] Forense rápida em WordPress invadido: logs, cron e arquivos que eu olho primeiro</title>
       <link>https://www.vivaolinux.com.br/artigo/Forense-rapida-em-WordPress-invadido-logs-cron-e-arquivos-que-eu-olho-primeiro/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:51 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Forense-rapida-em-WordPress-invadido-logs-cron-e-arquivos-que-eu-olho-primeiro/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -237,7 +197,7 @@
       <title>[Viva o Linux] &quot;Ninguém consegue hackear microfilme&quot;: Kodak ressuscita formato de arquivamento analógico em meio à ameaça da IA</title>
       <link>https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:51 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ninguem-consegue-hackear-microfilme-kodak-ressuscita-formato-de-arquivamento-analogico-de-500-anos-em-meio-a-ameaca-da-inteligencia-artificial/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
@@ -245,9 +205,49 @@
       <title>[Viva o Linux] GGUF dividido no Linux: descubra qual parte está faltando antes de abrir o modelo</title>
       <link>https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</link>
       <description></description>
-      <pubDate>Sat, 26 Dec 2026 04:46:51 -0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
       <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/GGUF-dividido-no-Linux-descubra-qual-parte-esta-faltando-antes-de-abrir-o-modelo/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
+      <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
+      <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
+      <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
+    </item>
+    <item>
+      <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
+      <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
+      <description></description>
+      <pubDate>Sat, 26 Dec 2026 11:27:39 -0000</pubDate>
+      <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
+      <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
     <item>
       <title>[FSFLA] 6point4.en</title>
