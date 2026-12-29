@@ -13,7 +13,7 @@
     <language>pt-BR</language>
     <copyright>Conteúdo de propriedade de cada fonte original</copyright>
     <managingEditor>libreufop@ufop.edu.br</managingEditor>
-    <lastBuildDate>Tue, 29 Dec 2026 10:28:57 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:31:53 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://lecompufop.github.io/LibreUFOP/feed.xml" rel="self" type="application/rss+xml"/>
 
@@ -50,10 +50,26 @@
       <source url="https://blog.4linux.com.br/feed/">4Linux</source>
     </item>
     <item>
+      <title>[LWN] KVM Forum</title>
+      <link>https://kvm-forum.qemu.org/</link>
+      <description></description>
+      <pubDate>Tue, 29 Dec 2026 18:31:53 -0000</pubDate>
+      <guid isPermaLink="false">https://kvm-forum.qemu.org/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
+      <title>[LWN] Full Story</title>
+      <link>https://lwn.net/Articles/1113887/</link>
+      <description></description>
+      <pubDate>Tue, 29 Dec 2026 18:31:53 -0000</pubDate>
+      <guid isPermaLink="false">https://lwn.net/Articles/1113887/</guid>
+      <source url="https://lwn.net/">LWN</source>
+    </item>
+    <item>
       <title>[LWN] ioctl()</title>
       <link>https://www.man7.org/linux/man-pages/man2/ioctl.2.html</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:57 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:53 -0000</pubDate>
       <guid isPermaLink="false">https://www.man7.org/linux/man-pages/man2/ioctl.2.html</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -61,7 +77,7 @@
       <title>[LWN] Full Story</title>
       <link>https://lwn.net/Articles/1114754/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:57 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:53 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1114754/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
@@ -69,31 +85,15 @@
       <title>[LWN] 7.4 kernel release announcement</title>
       <link>https://lwn.net/Articles/1115195/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:57 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:53 -0000</pubDate>
       <guid isPermaLink="false">https://lwn.net/Articles/1115195/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] Full Story</title>
-      <link>https://lwn.net/Articles/1115624/</link>
-      <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:57 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1115624/</guid>
-      <source url="https://lwn.net/">LWN</source>
-    </item>
-    <item>
-      <title>[LWN] the predictions we made</title>
-      <link>https://lwn.net/Articles/1052269/</link>
-      <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:57 -0000</pubDate>
-      <guid isPermaLink="false">https://lwn.net/Articles/1052269/</guid>
       <source url="https://lwn.net/">LWN</source>
     </item>
     <item>
       <title>[Linux Foundation] A Banner Year for Insights: Reflecting on The State of Open Source Key Findings From 29 Studies, Including Return on Investment, Governance, and the Impact of AI</title>
       <link>https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:51 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/a-banner-year-for-insights-reflecting-on-2026-research</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -101,7 +101,7 @@
       <title>[Linux Foundation] Linux Foundation Newsletter: December 2026</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:51 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2026</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -109,7 +109,7 @@
       <title>[Linux Foundation] How Does a Manufacturing Nation Embrace Open Source in the Age of AI? A View from Japan</title>
       <link>https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:51 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/how-does-a-manufacturing-nation-embrace-open-source-in-the-age-of-ai-a-view-from-japan</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -117,7 +117,7 @@
       <title>[Linux Foundation] Linux Foundation to Bring Scarf Usage Intelligence to the Global Open Source Community</title>
       <link>https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:51 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/linux-foundation-to-bring-scarf-usage-intelligence-to-the-global-open-source-community</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
@@ -125,48 +125,48 @@
       <title>[Linux Foundation] Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report</title>
       <link>https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:51 -0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 18:31:48 -0000</pubDate>
       <guid isPermaLink="false">https://www.linuxfoundation.org/blog/navigating-ai-and-digital-sovereignty-through-open-governance-perspectives-on-the-2026-state-of-open-source-in-europe-report</guid>
       <source url="https://www.linuxfoundation.org/blog">Linux Foundation</source>
     </item>
     <item>
-      <title>[Viva o Linux] Distrobox 2.0 chega com reescrita em Go e ferramenta de migração</title>
-      <link>https://www.vivaolinux.com.br/noticia/distrobox-2-0-chega-com-reescrita-em-go-e-ferramenta-de-migracao/</link>
+      <title>[Viva o Linux] NTFS3 no Linux 7.5 ganha reforços para evitar corrupção e vazamento de dados</title>
+      <link>https://www.vivaolinux.com.br/noticia/ntfs3-no-linux-7-5-ganha-reforcos-para-evitar-corrupcao-e-vazamento-de-dados/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/distrobox-2-0-chega-com-reescrita-em-go-e-ferramenta-de-migracao/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:47 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/ntfs3-no-linux-7-5-ganha-reforcos-para-evitar-corrupcao-e-vazamento-de-dados/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
-      <title>[Viva o Linux] Linux Mint 27 chega com Wayland no Cinnamon, novos apps e base no Ubuntu 26.04 LTS</title>
-      <link>https://www.vivaolinux.com.br/noticia/linux-mint-27-chega-com-wayland-no-cinnamon-novos-apps-e-base-no-ubuntu-26-04-lts/</link>
+      <title>[Viva o Linux] Falha em kernel Linux permite execução remota com privilégios de root em servidores antigos</title>
+      <link>https://www.vivaolinux.com.br/noticia/falha-em-kernel-linux-permite-execucao-remota-com-privilegios-de-root-em-servidores-antigos/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/linux-mint-27-chega-com-wayland-no-cinnamon-novos-apps-e-base-no-ubuntu-26-04-lts/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:47 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/falha-em-kernel-linux-permite-execucao-remota-com-privilegios-de-root-em-servidores-antigos/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
-      <title>[Viva o Linux] Atualizando o Linux Mint 22.3 &quot;Zena&quot; para o Linux Mint 27 &quot;Adrien&quot; sem reinstalar</title>
-      <link>https://www.vivaolinux.com.br/dica/Atualizando-o-Linux-Mint-223-Zena-para-o-Linux-Mint-27-Adrien-sem-reinstalar/</link>
+      <title>[Viva o Linux] Mesa 26.3.3 corrige falhas em drivers de GPU abertos para AMD, Intel e NVIDIA no Linux</title>
+      <link>https://www.vivaolinux.com.br/noticia/mesa-26-3-3-corrige-falhas-em-drivers-de-gpu-abertos-para-amd-intel-e-nvidia-no-linux/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Atualizando-o-Linux-Mint-223-Zena-para-o-Linux-Mint-27-Adrien-sem-reinstalar/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:47 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/mesa-26-3-3-corrige-falhas-em-drivers-de-gpu-abertos-para-amd-intel-e-nvidia-no-linux/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
-      <title>[Viva o Linux] Tampermonkey: botão de um clique para copiar dados formatados de qualquer página</title>
-      <link>https://www.vivaolinux.com.br/dica/Tampermonkey-botao-de-um-clique-para-copiar-dados-formatados-de-qualquer-pagina/</link>
+      <title>[Viva o Linux] OpenSSH 10.7 chega com correções de segurança e avanço rumo à criptografia pós-quântica</title>
+      <link>https://www.vivaolinux.com.br/noticia/openssh-10-7-chega-com-correcoes-de-seguranca-e-avanco-rumo-a-criptografia-pos-quantica/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Tampermonkey-botao-de-um-clique-para-copiar-dados-formatados-de-qualquer-pagina/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:47 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/noticia/openssh-10-7-chega-com-correcoes-de-seguranca-e-avanco-rumo-a-criptografia-pos-quantica/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
-      <title>[Viva o Linux] Doom clássico no Linux com UZDoom: instalação, IWAD gratuito e megawads da comunidade</title>
-      <link>https://www.vivaolinux.com.br/dica/Doom-classico-no-Linux-com-UZDoom-instalacao-IWAD-gratuito-e-megawads-da-comunidade/</link>
+      <title>[Viva o Linux] Temporizador no navegador para blocos de foco no Linux: guia prático</title>
+      <link>https://www.vivaolinux.com.br/artigo/Temporizador-no-navegador-para-blocos-de-foco-no-Linux-guia-pratico/</link>
       <description></description>
-      <pubDate>Tue, 29 Dec 2026 10:28:50 -0000</pubDate>
-      <guid isPermaLink="false">https://www.vivaolinux.com.br/dica/Doom-classico-no-Linux-com-UZDoom-instalacao-IWAD-gratuito-e-megawads-da-comunidade/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:47 -0000</pubDate>
+      <guid isPermaLink="false">https://www.vivaolinux.com.br/artigo/Temporizador-no-navegador-para-blocos-de-foco-no-Linux-guia-pratico/</guid>
       <source url="https://www.vivaolinux.com.br/">Viva o Linux</source>
     </item>
     <item>
